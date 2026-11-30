@@ -5,18 +5,110 @@
   <title>Projects | Jaden Dunning</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="index.html">JADEN DUNNING<span>.</span></a><nav><a href="index.html">About</a><a href="resume.html">Resume</a><a class="active" href="projects.html">Projects</a></nav></header>
+<header class="site-header"><a class="brand" href="index.html">Jaden Dunning<span>.</span></a><nav><a href="index.html">About</a><a href="resume.html">Resume</a><a class="active" href="projects.html">Projects</a></nav></header>
 <main class="page">
-  <div class="page-head"><p class="eyebrow">02 / SELECTED WORK</p><h1>Projects</h1><p class="lead">A selection of engineering work across unmanned systems, integration, fabrication, and field operations.</p></div>
+  <div class="page-head"><h1>Projects</h1><p class="lead">Click a project to see the details.</p></div>
+
+  <!--
+    To add a photo: put it in images/projects/ using the file name in each card's <img src="...">.
+    To add a project: copy one <button class="project-card"> block and change the image, title and details.
+  -->
   <section class="project-grid">
-    <article class="project featured"><div class="project-art tak"><span>TAK</span></div><div class="project-body"><p class="tag">SYSTEMS INTEGRATION</p><h2>THOR UAS / TAK Integration</h2><p>Developing the integration between the THOR UAS, TAK server, position data, and video workflows. Work includes POI updates, metadata, server connectivity, and video forwarding/broadcasting.</p><div class="chips"><span>TAK</span><span>UAS</span><span>Networking</span><span>Video</span></div></div></article>
-    <article class="project"><div class="project-art payload"><span>PAYLOAD</span></div><div class="project-body"><p class="tag">MECHANICAL DESIGN</p><h2>UAS Payload Integration</h2><p>Rapidly design and fabricate mechanical and electronic interfaces for payloads across Group 1, 2, and 3 UAS platforms using additive manufacturing and machining.</p><div class="chips"><span>SolidWorks</span><span>3D Printing</span><span>Machining</span></div></div></article>
-    <article class="project"><div class="project-art harness"><span>WIRING</span></div><div class="project-body"><p class="tag">HARDWARE</p><h2>Harnesses & Breakout Cables</h2><p>Fabricate custom wire harnesses and breakout cables to support payload integration, troubleshooting, and interoperability between systems.</p><div class="chips"><span>Soldering</span><span>Wiring</span><span>Integration</span></div></div></article>
-    <article class="project"><div class="project-art field"><span>FIELD</span></div><div class="project-body"><p class="tag">OPERATIONS</p><h2>UAS / UGV Demonstrations</h2><p>Lead engineering support for business development demonstrations, including flight operations, Pilot in Command responsibilities, networking troubleshooting, repairs, and system readiness.</p><div class="chips"><span>FAA Part 107</span><span>FPV</span><span>UGV</span></div></div></article>
-    <article class="project"><div class="project-art tdp"><span>TDP</span></div><div class="project-body"><p class="tag">PRODUCT DEVELOPMENT</p><h2>Technical Data Packages</h2><p>Updated Blast Management product-line Technical Data Packages from Inventor to SolidWorks while managing EBOM and MBOM data and manufacturing documentation.</p><div class="chips"><span>SolidWorks</span><span>EBOM</span><span>MBOM</span></div></div></article>
-    <article class="project"><div class="project-art software"><span>CODE</span></div><div class="project-body"><p class="tag">SOFTWARE + SYSTEMS</p><h2>Rapid Engineering Solutions</h2><p>Rapidly develop software and networking solutions to support new product capabilities, field troubleshooting, system interoperability, and mission-ready demonstrations.</p><div class="chips"><span>Python</span><span>Linux</span><span>Networking</span></div></div></article>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/thor-tak.jpg" alt="" onerror="this.remove()">
+      <h2>THOR UAS / TAK Integration</h2>
+      <div class="details">
+        <p class="modal-tag">Systems integration</p>
+        <p>Developing the integration between the THOR UAS, TAK server, position data, and video workflows. Work includes POI updates, metadata, server connectivity, and video forwarding/broadcasting.</p>
+        <div class="chips"><span>TAK</span><span>UAS</span><span>Networking</span><span>Video</span></div>
+      </div>
+    </button>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/payload.jpg" alt="" onerror="this.remove()">
+      <h2>UAS Payload Integration</h2>
+      <div class="details">
+        <p class="modal-tag">Mechanical design</p>
+        <p>Rapidly design and fabricate mechanical and electronic interfaces for payloads across Group 1, 2, and 3 UAS platforms using additive manufacturing and machining.</p>
+        <div class="chips"><span>SolidWorks</span><span>3D Printing</span><span>Machining</span></div>
+      </div>
+    </button>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/harness.jpg" alt="" onerror="this.remove()">
+      <h2>Harnesses &amp; Breakout Cables</h2>
+      <div class="details">
+        <p class="modal-tag">Hardware</p>
+        <p>Fabricate custom wire harnesses and breakout cables to support payload integration, troubleshooting, and interoperability between systems.</p>
+        <div class="chips"><span>Soldering</span><span>Wiring</span><span>Integration</span></div>
+      </div>
+    </button>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/demos.jpg" alt="" onerror="this.remove()">
+      <h2>UAS / UGV Demonstrations</h2>
+      <div class="details">
+        <p class="modal-tag">Field operations</p>
+        <p>Lead engineering support for business development demonstrations, including flight operations, Pilot in Command responsibilities, networking troubleshooting, repairs, and system readiness.</p>
+        <div class="chips"><span>FAA Part 107</span><span>FPV</span><span>UGV</span></div>
+      </div>
+    </button>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/tdp.jpg" alt="" onerror="this.remove()">
+      <h2>Technical Data Packages</h2>
+      <div class="details">
+        <p class="modal-tag">Product development</p>
+        <p>Updated Blast Management product-line Technical Data Packages from Inventor to SolidWorks while managing EBOM and MBOM data and manufacturing documentation.</p>
+        <div class="chips"><span>SolidWorks</span><span>EBOM</span><span>MBOM</span></div>
+      </div>
+    </button>
+
+    <button class="project-card" type="button">
+      <img src="images/projects/software.jpg" alt="" onerror="this.remove()">
+      <h2>Rapid Engineering Solutions</h2>
+      <div class="details">
+        <p class="modal-tag">Software + systems</p>
+        <p>Rapidly develop software and networking solutions to support new product capabilities, field troubleshooting, system interoperability, and mission-ready demonstrations.</p>
+        <div class="chips"><span>Python</span><span>Linux</span><span>Networking</span></div>
+      </div>
+    </button>
+
   </section>
 </main>
+
+<dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+  <button class="modal-close" type="button" aria-label="Close">&times;</button>
+  <div class="modal-image" id="modal-image"></div>
+  <div class="modal-body">
+    <h2 id="modal-title"></h2>
+    <div id="modal-details"></div>
+  </div>
+</dialog>
+
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC</span></footer>
+
+<script>
+  const modal = document.getElementById('project-modal');
+  const modalImage = document.getElementById('modal-image');
+  const modalTitle = document.getElementById('modal-title');
+  const modalDetails = document.getElementById('modal-details');
+
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const img = card.querySelector('img');
+      modalImage.innerHTML = img ? `<img src="${img.getAttribute('src')}" alt="">` : '';
+      modalImage.style.background = getComputedStyle(card).backgroundImage;
+      modalTitle.textContent = card.querySelector('h2').textContent;
+      modalDetails.innerHTML = card.querySelector('.details').innerHTML;
+      modal.showModal();
+    });
+  });
+
+  modal.querySelector('.modal-close').addEventListener('click', () => modal.close());
+  // Close when clicking the dark area outside the popup
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+</script>
 </body>
 </html>
