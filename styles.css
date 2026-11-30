@@ -134,3 +134,4 @@ footer{background:var(--navy);padding:26px 6vw;display:flex;justify-content:spac
 .modal-image img{width:auto;max-width:100%;height:auto;max-height:60vh;object-fit:contain}
 .hero-photo img{object-position:50% 62%}
 @media(max-width:800px){.hero-photo{aspect-ratio:4/5}}
+.page-head .download{margin-top:24px}
