@@ -7,124 +7,58 @@
 <body>
 <header class="site-header"><a class="brand" href="index.html">Jaden Dunning<span>.</span></a><nav><a href="index.html">About</a><a href="resume.html">Resume</a><a class="active" href="projects.html">Projects</a></nav></header>
 <main class="page">
-  <div class="page-head"><h1>Projects</h1><p class="lead">Click a project to see the details.</p></div>
+  <div class="page-head"><h1>Projects</h1><p class="lead">Select a project to read more.</p></div>
 
   <!--
-    To add a photo: put it in images/projects/ using the file name in each card's <img src="...">.
-    To add a project: copy one <button class="project-card"> block and change the image, title and details.
+    Each card links to its own page in the projects/ folder (for example projects/cv360.html).
+    Card photos live in images/projects/.
   -->
   <section class="project-grid">
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/thor-tak.html">
       <img src="images/projects/thor-tak.jpg" alt="" onerror="this.remove()">
       <h2>THOR UAS / TAK Integration</h2>
-      <div class="details">
-        <p class="modal-tag">Systems integration</p>
-        <p>Developing the integration between the THOR UAS, TAK server, position data, and video workflows. Work includes POI updates, metadata, server connectivity, and video forwarding/broadcasting.</p>
-        <div class="chips"><span>TAK</span><span>UAS</span><span>Networking</span><span>Video</span></div>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/payload.html">
       <img src="images/projects/payload.jpg" alt="" onerror="this.remove()">
       <h2>UAS Payload Integration</h2>
-      <div class="details">
-        <p class="modal-tag">Mechanical design</p>
-        <p>Rapidly design and fabricate mechanical and electronic interfaces for payloads across Group 1, 2, and 3 UAS platforms using additive manufacturing and machining.</p>
-        <div class="chips"><span>SolidWorks</span><span>3D Printing</span><span>Machining</span></div>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/demos.html">
       <img src="images/projects/demos.jpg" alt="" onerror="this.remove()">
       <h2>UAS / UGV Demonstrations</h2>
-      <div class="details">
-        <p class="modal-tag">Field operations</p>
-        <p>Lead engineering support for business development demonstrations, including flight operations, Pilot in Command responsibilities, networking troubleshooting, repairs, and system readiness.</p>
-        <div class="chips"><span>FAA Part 107</span><span>FPV</span><span>UGV</span></div>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/cv360.html">
       <img src="images/projects/cv360.jpg" alt="" onerror="this.remove()">
       <h2>CV360</h2>
-      <div class="details">
-        <p class="modal-tag">Project</p>
-        <p>Details coming soon.</p>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/software.html">
       <img src="images/projects/software.jpg" alt="" onerror="this.remove()">
       <h2>Rapid Engineering Solutions</h2>
-      <div class="details">
-        <p class="modal-tag">Software + systems</p>
-        <p>Rapidly develop software and networking solutions to support new product capabilities, field troubleshooting, system interoperability, and mission-ready demonstrations.</p>
-        <div class="chips"><span>Python</span><span>Linux</span><span>Networking</span></div>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/red-reader.html">
       <img src="images/projects/red-reader.jpg" alt="" onerror="this.remove()">
       <h2>Chemical Reaction Reader</h2>
-      <div class="details">
-        <p class="modal-tag">Project</p>
-        <p>Details coming soon.</p>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/lot-inspection.html">
       <img src="images/projects/lot-inspection.jpg" alt="" onerror="this.remove()">
       <h2>Lot Inspection</h2>
-      <div class="details">
-        <p class="modal-tag">Project</p>
-        <p>Details coming soon.</p>
-      </div>
-    </button>
+    </a>
 
-    <button class="project-card" type="button">
+    <a class="project-card" href="projects/iuid-labels.html">
       <img src="images/projects/iuid-labels.jpg" alt="" onerror="this.remove()">
       <h2>IUID Labels</h2>
-      <div class="details">
-        <p class="modal-tag">Project</p>
-        <p>Details coming soon.</p>
-      </div>
-    </button>
+    </a>
 
   </section>
 </main>
 
-<dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
-  <button class="modal-close" type="button" aria-label="Close">&times;</button>
-  <div class="modal-image" id="modal-image"></div>
-  <div class="modal-body">
-    <h2 id="modal-title"></h2>
-    <div id="modal-details"></div>
-  </div>
-</dialog>
-
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC – Baltimore, MD</span></footer>
 
-<script>
-  const modal = document.getElementById('project-modal');
-  const modalImage = document.getElementById('modal-image');
-  const modalTitle = document.getElementById('modal-title');
-  const modalDetails = document.getElementById('modal-details');
-
-  document.querySelectorAll('.project-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const img = card.querySelector('img');
-      modalImage.innerHTML = img ? `<img src="${img.getAttribute('src')}" alt="">` : '';
-      modalImage.style.background = getComputedStyle(card).backgroundImage;
-      modalTitle.textContent = card.querySelector('h2').textContent;
-      modalDetails.innerHTML = card.querySelector('.details').innerHTML;
-      modal.showModal();
-    });
-  });
-
-  modal.querySelector('.modal-close').addEventListener('click', () => modal.close());
-  // Close when clicking the dark area outside the popup
-  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
-</script>
 </body>
 </html>
