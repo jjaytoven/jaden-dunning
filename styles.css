@@ -192,3 +192,7 @@ nav{align-items:center}
   .theme-toggle{width:30px;height:30px}
 }
 .motto-quote{font-style:italic;font-size:22px}
+/* Cards without detail pages (not clickable) */
+div.project-card{cursor:default}
+div.project-card:hover img{transform:none}
+div.project-card:hover h2{text-decoration:none}

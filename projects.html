@@ -2,59 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | Jaden Dunning</title><link rel="stylesheet" href="styles.css?v=202611301323">
-  <script src="theme.js?v=202611301323"></script>
+  <title>Projects | Jaden Dunning</title><link rel="stylesheet" href="styles.css?v=202611301438">
+  <script src="theme.js?v=202611301438"></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="index.html">Engineering Blog</a><nav><a href="index.html">About</a><a href="resume.html">Resume</a><a class="active" href="projects.html">Projects</a><a href="motto.html">Motto</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button></nav></header>
 <main class="page">
-  <div class="page-head"><h1>Projects</h1><p class="lead">Select a project to read more.</p></div>
+  <div class="page-head"><h1>Projects</h1></div>
 
   <!--
-    Each card links to its own page in the projects/ folder (for example projects/cv360.html).
+    Detail pages are hidden for now. To show them again, change each <div class="project-card" data-page="..."> back to <a class="project-card" href="...">.
     Card photos live in images/projects/.
   -->
   <section class="project-grid">
 
-    <a class="project-card" href="projects/thor-tak.html">
+    <div class="project-card" data-page="projects/thor-tak.html">
       <img src="images/projects/thor-tak.jpg" alt="" onerror="this.remove()">
       <h2>THOR UAS / TAK Integration</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/payload.html">
+    <div class="project-card" data-page="projects/payload.html">
       <img src="images/projects/payload.jpg" alt="" onerror="this.remove()">
       <h2>UAS Payload Integration</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/demos.html">
+    <div class="project-card" data-page="projects/demos.html">
       <img src="images/projects/demos.jpg" alt="" onerror="this.remove()">
       <h2>UAS / UGV Demonstrations</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/cv360.html">
+    <div class="project-card" data-page="projects/cv360.html">
       <img src="images/projects/cv360.jpg" alt="" onerror="this.remove()">
       <h2>CV360</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/software.html">
+    <div class="project-card" data-page="projects/software.html">
       <img src="images/projects/software.jpg" alt="" onerror="this.remove()">
       <h2>Rapid Engineering Solutions</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/red-reader.html">
+    <div class="project-card" data-page="projects/red-reader.html">
       <img src="images/projects/red-reader.jpg" alt="" onerror="this.remove()">
       <h2>Chemical Reaction Reader</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/lot-inspection.html">
+    <div class="project-card" data-page="projects/lot-inspection.html">
       <img src="images/projects/lot-inspection.jpg" alt="" onerror="this.remove()">
       <h2>Lot Inspection</h2>
-    </a>
+    </div>
 
-    <a class="project-card" href="projects/iuid-labels.html">
+    <div class="project-card" data-page="projects/iuid-labels.html">
       <img src="images/projects/iuid-labels.jpg" alt="" onerror="this.remove()">
       <h2>IUID Labels</h2>
-    </a>
+    </div>
 
   </section>
 </main>
