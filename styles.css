@@ -209,3 +209,11 @@ div.project-card:hover h2{text-decoration:none}
 .img-pair img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:8px}
 .img-pair figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 @media(max-width:520px){.img-pair{grid-template-columns:1fr}}
+/* Motto story */
+.motto-story{max-width:780px;margin:0 auto;padding:70px 6vw 90px;box-sizing:content-box}
+.motto-story::after{content:"";display:block;clear:both}
+.motto-story p{color:var(--muted);font-size:18px;margin:0 0 18px}
+.motto-story .float-img{width:40%}
+.motto-link a{color:var(--accent-text);font-weight:600;text-decoration:none}
+.motto-link a:hover{text-decoration:underline}
+@media(max-width:800px){.motto-story{padding:48px 16px 64px}}
