@@ -1,40 +1,67 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rapid Engineering Solutions | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611302007">
-  <script src="../theme.js?v=202611302007"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rapid Engineering Solutions | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611302111">
+  <script src="../theme.js?v=202611302111"></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="../index.html">Engineering Blog</a><nav><a href="../index.html">About</a><a href="../resume.html">Resume</a><a class="active" href="../projects.html">Projects</a><a href="../motto.html">Motto</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button></nav></header>
 <main class="page project-page">
   <a class="back-link" href="../projects.html">&larr; All projects</a>
   <header class="project-head">
-    <p class="project-tag">Software + systems</p>
+    <p class="project-tag">Field engineering</p>
     <h1>Rapid Engineering Solutions</h1>
-    <div class="chips"><span>Python</span><span>Linux</span><span>Networking</span></div>
+    <div class="chips"><span>Soldering</span><span>Cable fabrication</span><span>Field repair</span><span>CLIK</span><span>Troubleshooting</span></div>
   </header>
-  <figure class="project-hero"><img src="../images/projects/software.jpg" alt="Rapid Engineering Solutions"></figure>
 
   <article class="project-body">
-    <h2>Overview</h2>
-    <p>Rapidly develop software and networking solutions to support new product capabilities, field troubleshooting, system interoperability, and mission-ready demonstrations.</p>
+    <h2>Out-of-the-box solutions</h2>
+    <p>Being the engineer at field demonstrations requires out-of-the-box solutions. When something breaks or doesn&rsquo;t fit hours away from the shop, there&rsquo;s no ordering a part and waiting for it. You work with what you brought, and you make it work.</p>
 
-    <h2>What I did</h2>
-    <!-- Replace placeholder.svg with a real photo, e.g. ../images/projects/software-2.jpg -->
-    <figure class="float-img">
-      <img src="../images/placeholder.svg" alt="Placeholder image">
-      <figcaption>Image caption goes here.</figcaption>
+    <h2>Cables and step-downs in the field</h2>
+    <div class="img-pair">
+      <figure><img src="../images/projects/rapid/adapters.jpg" alt="Custom power adapters and a step-down converter with XT and Anderson connectors"><figcaption>Adapters and a step-down built for a demo.</figcaption></figure>
+      <figure><img src="../images/projects/rapid/field-cable.jpg" alt="Hand holding an XT to Anderson power adapter cable in the field"><figcaption>A power adapter made in the field.</figcaption></figure>
+    </div>
+    <p>A lot of my fixes start with a soldering iron. I&rsquo;ve built power cables, adapters and voltage step-downs in the field, so a payload or radio can run off whatever power the aircraft or ground station has available.</p>
+    <p>Different vendors use different connectors, so an XT90 on one side and an Anderson Powerpole on the other is a normal day. Having the right adapter in the bag is often the difference between flying and packing up.</p>
+
+    <h2>Saving weight, one connector at a time</h2>
+    <figure class="float-img tall">
+      <img src="../images/projects/rapid/usb-solder.jpg" alt="Handheld payload controller with a USB-A cable">
+      <figcaption>Soldering a USB-A connector onto a controller cable.</figcaption>
     </figure>
-    <p>Example text: describe your role on this project and the main steps you took. Explain the problem you were solving, who it was for, and what made it challenging. This paragraph wraps around the image so the page reads like an article.</p>
-    <p>Example text: walk through the design and build process. Mention the tools, materials and methods you used, such as CAD software, 3D printing, machining, wiring or code, and any testing you ran to prove it worked.</p>
-    <p>Example text: talk about anything you changed along the way, what you learned, and how you worked with other engineers, technicians or customers to get it finished.</p>
+    <p>Sometimes the solution is small. I&rsquo;ve soldered USB-A connectors directly onto cables to cut out bulky adapters and save weight.</p>
+    <p>On a small drone, every gram counts. Fewer adapters also means fewer connections that can wiggle loose in flight.</p>
 
-    <h2>Result</h2>
-    <p>Example text: share the outcome. Where possible, use numbers such as time saved, units delivered, weight reduced or a successful demonstration.</p>
+    <h2>Cannibalizing to get back in the air</h2>
+    <figure class="float-img left tall">
+      <img src="../images/projects/rapid/cannibalize.jpg" alt="Underside of a small drone opened up for repair with parts exposed">
+      <figcaption>Swapping parts between drones to fix a crashed one.</figcaption>
+    </figure>
+    <p>Drones crash. When one goes down at a demo and there are no spare parts, I&rsquo;ve cannibalized another drone to fix it, swapping arms, motors, cameras or whatever it takes.</p>
+    <p>Knowing how the aircraft comes apart, and how it goes back together, means one good drone can come out of two broken ones.</p>
+
+    <h2>CLIK payloads on older aircraft</h2>
+    <figure class="float-img tall">
+      <img src="../images/projects/rapid/clik-adapter.jpg" alt="801 series connector adapter wired to RJ45 and XT60 on a UAS payload plate">
+      <figcaption>My 801 to RJ45 and XT60 adapter.</figcaption>
+    </figure>
+    <p>Not every aircraft in our fleet is CLIK compliant. Our older marketing assets use RJ45 for data and XT60 for power, while newer CLIK payloads use 801 series connectors.</p>
+    <p>To bridge the gap, I created an 801 to RJ45 and XT60 adapter. Now we can use CLIK-compliant payloads on our older aircraft and show them off at demos without needing a brand-new platform.</p>
+
+    <h2>Fixing it in the hotel lobby</h2>
+    <figure class="float-img left tall">
+      <img src="../images/projects/rapid/hotel-lobby.jpg" alt="Jaden and a teammate working on a drone on the floor of a hotel lobby">
+      <figcaption>Troubleshooting the night before a demo.</figcaption>
+    </figure>
+    <p>Sometimes it takes overnighting parts from Amazon and troubleshooting in a hotel lobby. Some of my best fixes have happened the night before a demo, sitting on a lobby floor with the aircraft in pieces.</p>
+    <p>By morning, the drone is back together, tested and ready to fly. The customer never sees the late night, only that the system works.</p>
+    <p>That&rsquo;s what rapid engineering really means to me: no one cares about the numbers on the spec sheet. Can it do what you said it will do? Whatever it takes, I make it work.</p>
   </article>
 
-  <nav class="project-next"><a href="../projects.html">&larr; All projects</a><a href="red-reader.html">Next: Chemical Reaction Reader &rarr;</a></nav>
+  <nav class="project-next"><a href="../projects.html">&larr; All projects</a></nav>
 </main>
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC – Baltimore, MD</span></footer>
 </body>
