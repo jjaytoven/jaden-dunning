@@ -196,3 +196,10 @@ nav{align-items:center}
 div.project-card{cursor:default}
 div.project-card:hover img{transform:none}
 div.project-card:hover h2{text-decoration:none}
+/* Story layout on project pages */
+.float-img.left{float:left;clear:both;margin:6px 30px 16px 0}
+.wide-img{margin:8px 0 24px;clear:both}
+.wide-img img{width:100%;border-radius:8px}
+.wide-img figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+@media(max-width:640px){.float-img.left{float:none;margin:4px 0 20px}}
+.float-img.stack{clear:right}

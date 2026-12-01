@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UAS / UGV Demonstrations | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611301438">
-  <script src="../theme.js?v=202611301438"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UAS / UGV Demonstrations | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611301939">
+  <script src="../theme.js?v=202611301939"></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="../index.html">Engineering Blog</a><nav><a href="../index.html">About</a><a href="../resume.html">Resume</a><a class="active" href="../projects.html">Projects</a><a href="../motto.html">Motto</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button></nav></header>
@@ -12,29 +12,58 @@
   <header class="project-head">
     <p class="project-tag">Field operations</p>
     <h1>UAS / UGV Demonstrations</h1>
-    <div class="chips"><span>FAA Part 107</span><span>FPV</span><span>UGV</span></div>
+    <div class="chips"><span>Group 1&ndash;3 UAS</span><span>TAK</span><span>SSL</span><span>Frequency deconfliction</span><span>Field troubleshooting</span></div>
   </header>
-  <figure class="project-hero"><img src="../images/projects/demos.jpg" alt="UAS / UGV Demonstrations"></figure>
+  <figure class="project-hero"><img src="../images/projects/demos/team-field.jpg" alt="Demonstration team in a field with three drones flying overhead"></figure>
 
   <article class="project-body">
-    <h2>Overview</h2>
-    <p>Lead engineering support for business development demonstrations, including flight operations, Pilot in Command responsibilities, networking troubleshooting, repairs, and system readiness.</p>
-
-    <h2>What I did</h2>
-    <!-- Replace placeholder.svg with a real photo, e.g. ../images/projects/demos-2.jpg -->
+    <h2>Pack the van, drive, fly</h2>
     <figure class="float-img">
-      <img src="../images/placeholder.svg" alt="Placeholder image">
-      <figcaption>Image caption goes here.</figcaption>
+      <img src="../images/projects/demos.jpg" alt="Jaden running the ground station at a demonstration">
+      <figcaption>Running the ground station during a demonstration.</figcaption>
     </figure>
-    <p>Example text: describe your role on this project and the main steps you took. Explain the problem you were solving, who it was for, and what made it challenging. This paragraph wraps around the image so the page reads like an article.</p>
-    <p>Example text: walk through the design and build process. Mention the tools, materials and methods you used, such as CAD software, 3D printing, machining, wiring or code, and any testing you ran to prove it worked.</p>
-    <p>Example text: talk about anything you changed along the way, what you learned, and how you worked with other engineers, technicians or customers to get it finished.</p>
+    <p>In my current role, I support our business development team at customer demonstrations and industry expos. We demonstrate our Group 1&ndash;3 unmanned aircraft to PM UAS and to infantry units at bases around the country.</p>
+    <p>I&rsquo;m the guy who packs the van full of equipment, drives 12 hours to a military base, sets everything up, operates the system, and troubleshoots it when problems come up. By the time the customer shows up, the aircraft is ready to fly.</p>
+    <p>Demos rarely go exactly to plan. The weather changes, radios step on each other, and a cable that worked fine in the shop decides it doesn&rsquo;t want to work in the field. My job is to keep the system running and the demo moving, so the customer sees what the aircraft can really do.</p>
 
-    <h2>Result</h2>
-    <p>Example text: share the outcome. Where possible, use numbers such as time saved, units delivered, weight reduced or a successful demonstration.</p>
+    <h2>Showing every capability</h2>
+    <figure class="float-img left">
+      <img src="../images/projects/demos/chinook.jpg" alt="Drone on the field with a U.S. Army CH-47 Chinook behind it">
+      <figcaption>Our aircraft on the field with an Army CH-47 Chinook.</figcaption>
+    </figure>
+    <p>I&rsquo;ve taken part in many demonstrations with Army units. Each time, the goal is to show every capability the system has, so we can support business development and prove we meet the customer&rsquo;s requirements.</p>
+    <p>That covers everything from flight testing, to frequency deconfliction with the other systems on the range, to network troubleshooting in the field. When something goes wrong out there, there&rsquo;s no sending it back to the shop. You figure it out on the spot.</p>
+
+    <h2>Connecting THOR to TAK</h2>
+    <figure class="float-img">
+      <img src="../images/projects/thor-tak.jpg" alt="TAK map on a tablet showing aircraft positions">
+      <figcaption>THOR and other aircraft showing up on the TAK map.</figcaption>
+    </figure>
+    <figure class="float-img stack">
+      <img src="../images/projects/demos/tak-server.jpg" alt="TAK Server Metrics Dashboard on a laptop">
+      <figcaption>The TAK server I set up and configured for testing.</figcaption>
+    </figure>
+    <p>During the MRR competition, I configured our THOR UAS to connect to a TAK server and relay its position data to the TAK map. That put our aircraft on the same map the soldiers were already using, right next to their own team and the other systems in the area.</p>
+    <p>After the competition, I kept building on that integration. I got it working with the TAK UAS Tool plugin and set up video forwarding directly to TAK servers, so users could see the aircraft&rsquo;s camera feed from inside TAK.</p>
+    <p>To make the connection secure, I configured SSL so the TAK server and our C2 software could talk to each other in both directions. That meant working through certificates, server settings and plenty of testing before it was ready for the field.</p>
+    <p>It started as getting a dot on a map and turned into a full two-way link between our aircraft and the tools the customer already relies on.</p>
+
+    <h2>Working with the team</h2>
+    <figure class="wide-img">
+      <img src="../images/projects/demos/team-hangar.jpg" alt="Team standing behind a fixed-wing VTOL drone in a hangar">
+      <figcaption>With the team and one of our fixed-wing aircraft before a demonstration.</figcaption>
+    </figure>
+    <p>None of this happens alone. Every demonstration is a team effort between engineers, pilots, business development and the units we&rsquo;re working with. I&rsquo;ve learned as much from the soldiers using the systems as I have from the engineers who built them.</p>
+
+    <h2>Why I like this work</h2>
+    <p>Demonstrations are where my motto gets tested: no one cares about the numbers on the spec sheet. Can it do what you said it will do? Out on the range, in front of the people who will actually use it, is where we prove that it can.</p>
+    <figure class="wide-img">
+      <img src="../images/projects/demos/event.jpg" alt="Large group of industry and military participants at a defense innovation event">
+      <figcaption>Industry and Army participants at a defense innovation event.</figcaption>
+    </figure>
   </article>
 
-  <nav class="project-next"><a href="../projects.html">&larr; All projects</a><a href="payload.html">Next: UAS Payload Integration &rarr;</a></nav>
+  <nav class="project-next"><a href="../projects.html">&larr; All projects</a></nav>
 </main>
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC – Baltimore, MD</span></footer>
 </body>
