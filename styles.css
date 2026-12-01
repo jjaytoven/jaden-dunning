@@ -219,3 +219,13 @@ div.project-card:hover h2{text-decoration:none}
 @media(max-width:800px){.motto-story{padding:48px 16px 64px}}
 /* Motto page: hero only, fill the screen */
 .motto-hero:last-child{min-height:calc(100vh - 72px - 70px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+
+/* Phone fixes */
+@media(max-width:640px){
+  .project-body .float-img,.project-body .float-img.left,.project-body .float-img.tall,.motto-story .float-img{float:none;width:100%;margin:4px 0 22px}
+  .project-body .float-img img{max-height:460px;object-fit:cover}
+  .project-body h2{font-size:23px;line-height:1.25}
+  footer{flex-direction:column;gap:4px}
+  .motto-hero:last-child{min-height:calc(100vh - 110px - 90px)}
+}
+.motto-page{background:var(--navy)}
