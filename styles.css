@@ -217,3 +217,5 @@ div.project-card:hover h2{text-decoration:none}
 .motto-link a{color:var(--accent-text);font-weight:600;text-decoration:none}
 .motto-link a:hover{text-decoration:underline}
 @media(max-width:800px){.motto-story{padding:48px 16px 64px}}
+/* Motto page: hero only, fill the screen */
+.motto-hero:last-child{min-height:calc(100vh - 72px - 70px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
