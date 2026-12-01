@@ -1,40 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CV360 | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611302111">
-  <script src="../theme.js?v=202611302111"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV360 | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611302131">
+  <script src="../theme.js?v=202611302131"></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="../index.html">Engineering Blog</a><nav><a href="../index.html">About</a><a href="../resume.html">Resume</a><a class="active" href="../projects.html">Projects</a><a href="../motto.html">Motto</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button></nav></header>
 <main class="page project-page">
   <a class="back-link" href="../projects.html">&larr; All projects</a>
   <header class="project-head">
-    <p class="project-tag">Project</p>
+    <p class="project-tag">System integration</p>
     <h1>CV360</h1>
     
   </header>
-  <figure class="project-hero"><img src="../images/projects/cv360.jpg" alt="CV360"></figure>
 
   <article class="project-body">
-    <h2>Overview</h2>
-    <p>Details coming soon.</p>
-
-    <h2>What I did</h2>
-    <!-- Replace placeholder.svg with a real photo, e.g. ../images/projects/cv360-2.jpg -->
+    <h2>Something I&rsquo;d never done before</h2>
     <figure class="float-img">
-      <img src="../images/placeholder.svg" alt="Placeholder image">
-      <figcaption>Image caption goes here.</figcaption>
+      <img src="../images/projects/cv360/finished.jpg" alt="Finished CV360 Pelican case with its I/O panel on the side and lid open">
+      <figcaption>The finished CV360 case with the I/O panel I designed.</figcaption>
     </figure>
-    <p>Example text: describe your role on this project and the main steps you took. Explain the problem you were solving, who it was for, and what made it challenging. This paragraph wraps around the image so the page reads like an article.</p>
-    <p>Example text: walk through the design and build process. Mention the tools, materials and methods you used, such as CAD software, 3D printing, machining, wiring or code, and any testing you ran to prove it worked.</p>
-    <p>Example text: talk about anything you changed along the way, what you learned, and how you worked with other engineers, technicians or customers to get it finished.</p>
+    <p>Sometimes, I&rsquo;m tasked with things I&rsquo;ve never done before. CV360 was one of them: integrating a full system into a Pelican case and building the wiring harness to tie it all together.</p>
+    <p>There were no instructions and no previous version to copy. I had to figure out every step myself, from the first part I picked to the last cable I routed.</p>
 
-    <h2>Result</h2>
-    <p>Example text: share the outcome. Where possible, use numbers such as time saved, units delivered, weight reduced or a successful demonstration.</p>
+    <h2>Picking the components</h2>
+    <p>It started with picking the components: the correct gauge wire and eyelet size, the breaker, the fuse and the voltage converter. Every part had to handle the power the system needed, fit inside the case and hold up to being carried around in the field.</p>
+
+    <h2>Designing the I/O panel</h2>
+    <p>Next, I designed a panel for the I/O ports. That panel is how the user plugs into the system, so it needed the right mix of power and data connectors, labeled and laid out so they make sense without a manual.</p>
+
+    <h2>Planning the harness</h2>
+    <figure class="float-img left tall">
+      <img src="../images/projects/cv360/wiring.jpg" alt="Red power wires, Ethernet and USB cables routed from a breaker box to the I/O panel">
+      <figcaption>Power and data cables routed from the breaker box to the I/O panel.</figcaption>
+    </figure>
+    <p>Then came planning how everything should be connected: how long each cable should be and how it should be routed. Too short and it won&rsquo;t reach. Too long and you end up with a rat&rsquo;s nest that&rsquo;s hard to service.</p>
+    <p>I bundled and wrapped the cables so they follow clean paths around the components, with power and data kept organized. If something ever needs to be fixed in the field, the next person should be able to open the case and understand what they&rsquo;re looking at.</p>
+
+    <h2>Thinking like the user</h2>
+    <figure class="float-img tall">
+      <img src="../images/projects/cv360/layout.jpg" alt="Top-down view inside the case showing the computer, voltage converter, breaker box and wiring">
+      <figcaption>The layout: computer, voltage converter, breaker box and harness.</figcaption>
+    </figure>
+    <p>Finally, I worked out where every component should go. I had to think about how the user was going to transport and use the product.</p>
+    <p>I didn&rsquo;t want it to be top heavy, so I placed the heaviest part, the computer, toward the wheels. That keeps the case stable when it&rsquo;s rolled or set down.</p>
+    <p>I also had to figure out where the I/O panel and the intake and exhaust cutouts should go, so the user can plug in easily and the electronics can breathe while the case is closed up and running.</p>
+
+    <h2>Working with the manufacturing floor</h2>
+    <p>I worked with the team on our manufacturing floor to cut and bend the plates that mount the components to the Pelican case. They brought the shop experience, and I brought the layout and the measurements.</p>
+    <p>All of this was done without any instructions. CV360 taught me that you don&rsquo;t need to have done something before to get it done. You need to plan it, build it, and make it work.</p>
   </article>
 
-  <nav class="project-next"><a href="../projects.html">&larr; All projects</a><a href="demos.html">Next: UAS / UGV Demonstrations &rarr;</a></nav>
+  <nav class="project-next"><a href="../projects.html">&larr; All projects</a></nav>
 </main>
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC – Baltimore, MD</span></footer>
 </body>
