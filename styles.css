@@ -229,3 +229,18 @@ div.project-card:hover h2{text-decoration:none}
   .motto-hero:last-child{min-height:calc(100vh - 110px - 90px)}
 }
 .motto-page{background:var(--navy)}
+
+/* Phone: shorter photos on project pages */
+@media(max-width:640px){
+  .project-body .float-img img,.project-body .wide-img img{width:100%;height:260px;max-height:none;object-fit:cover}
+  .project-hero img{height:240px;max-height:none;object-fit:cover;width:100%}
+  .project-body .wide-img img[src*="event"]{height:auto;object-fit:contain}
+  .img-pair{grid-template-columns:1fr 1fr;gap:10px}
+  .img-pair img{height:170px;aspect-ratio:auto}
+  .img-pair figcaption{font-size:12px}
+  .project-head{margin-bottom:24px}
+  .project-head .chips{gap:6px}
+  .chips span{font-size:12px;padding:4px 9px}
+  .project-body figure figcaption{margin-top:6px}
+}
+@media(max-width:640px){.project-body img[src*="hotel-lobby"]{object-position:50% 15%}.project-body img[src*="usb-solder"]{object-position:50% 35%}}
