@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UAS Payload Integration | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611301939">
-  <script src="../theme.js?v=202611301939"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UAS Payload Integration | Jaden Dunning</title><link rel="stylesheet" href="../styles.css?v=202611302007">
+  <script src="../theme.js?v=202611302007"></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="../index.html">Engineering Blog</a><nav><a href="../index.html">About</a><a href="../resume.html">Resume</a><a class="active" href="../projects.html">Projects</a><a href="../motto.html">Motto</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button></nav></header>
@@ -12,29 +12,46 @@
   <header class="project-head">
     <p class="project-tag">Mechanical design</p>
     <h1>UAS Payload Integration</h1>
-    <div class="chips"><span>SolidWorks</span><span>3D Printing</span><span>Machining</span></div>
+    <div class="chips"><span>ICD</span><span>3D printing</span><span>Picatinny rails</span><span>CLIK</span><span>Networking</span></div>
   </header>
-  <figure class="project-hero"><img src="../images/projects/payload.jpg" alt="UAS Payload Integration"></figure>
+  <figure class="project-hero"><img src="../images/projects/payload.jpg" alt="Group 2 UAS with a payload mounted on its rails"></figure>
 
   <article class="project-body">
-    <h2>Overview</h2>
-    <p>Rapidly design and fabricate mechanical and electronic interfaces for payloads across Group 1, 2, and 3 UAS platforms using additive manufacturing and machining.</p>
-
-    <h2>What I did</h2>
-    <!-- Replace placeholder.svg with a real photo, e.g. ../images/projects/payload-2.jpg -->
+    <h2>It starts on the bench</h2>
     <figure class="float-img">
-      <img src="../images/placeholder.svg" alt="Placeholder image">
-      <figcaption>Image caption goes here.</figcaption>
+      <img src="../images/projects/payload/bench-test.jpg" alt="Gimbal camera payload connected to a bench power supply next to a Group 2 UAS">
+      <figcaption>Bench testing a gimbal payload before it goes on the aircraft.</figcaption>
     </figure>
-    <p>Example text: describe your role on this project and the main steps you took. Explain the problem you were solving, who it was for, and what made it challenging. This paragraph wraps around the image so the page reads like an article.</p>
-    <p>Example text: walk through the design and build process. Mention the tools, materials and methods you used, such as CAD software, 3D printing, machining, wiring or code, and any testing you ran to prove it worked.</p>
-    <p>Example text: talk about anything you changed along the way, what you learned, and how you worked with other engineers, technicians or customers to get it finished.</p>
+    <p>Payload integration usually starts with benchtop testing. I get a payload from a vendor, and using their ICD (interface control document), I work out how to connect it to our platform, both mechanically and electrically.</p>
+    <p>Before anything goes on an aircraft, I power it up on the bench and make sure it works the way the documentation says it should. It&rsquo;s a lot easier to find a problem on the table than on the flight line.</p>
 
-    <h2>Result</h2>
-    <p>Example text: share the outcome. Where possible, use numbers such as time saved, units delivered, weight reduced or a successful demonstration.</p>
+    <h2>Brackets that made it into the product</h2>
+    <figure class="float-img left tall">
+      <img src="../images/projects/payload/spectrum-bracket.jpg" alt="Spectrum analyzer payload on a printed bracket and quick-release rail mount">
+      <figcaption>The spectrum analyzer on the brackets I designed and printed.</figcaption>
+    </figure>
+    <p>I worked with CACI to integrate their spectrum analyzer onto our Group 2 platform. I designed and 3D printed the brackets to mount the payload, along with a bracket to hold the antenna to the payload.</p>
+    <p>Those brackets started out as prototypes on my bench and later made it into the production version that was supplied to the customer.</p>
+
+    <h2>Meeting military standards</h2>
+    <figure class="float-img">
+      <img src="../images/projects/payload/clik-rails.jpg" alt="Group 2 UAS with prototype Picatinny rails and a connector shroud with red caps">
+      <figcaption>Prototype Picatinny rails and a shroud for 801 series connectors.</figcaption>
+    </figure>
+    <p>Then there is complying with military standards. All Group 2 UAS must be CLIK compliant, so payloads can be swapped between platforms using the same mounts and connectors.</p>
+    <p>I prototyped Picatinny rails and a shroud to hold 801 series connectors. Those parts brought our platform up to Level 2 compliance.</p>
+
+    <h2>It&rsquo;s never that simple</h2>
+    <figure class="float-img left tall">
+      <img src="../images/projects/payload/demo-day.jpg" alt="Payloads and cables mounted on top of a UAS at a field demonstration">
+      <figcaption>A payload setup on demo day.</figcaption>
+    </figure>
+    <p>Ideally, once a payload is mounted and wired, we just need to configure the network settings to connect it. But it is never that simple.</p>
+    <p>On demo day, I&rsquo;ve had to jerry-rig payloads to the platform many times. A connector doesn&rsquo;t fit, a cable is too short, or a setting won&rsquo;t stick. Whatever the problem is, I do anything it takes for the demo to succeed.</p>
+    <p>That&rsquo;s what payload integration really is: getting someone else&rsquo;s hardware to work on our aircraft, first on the bench, then in the field when it counts.</p>
   </article>
 
-  <nav class="project-next"><a href="../projects.html">&larr; All projects</a><a href="software.html">Next: Rapid Engineering Solutions &rarr;</a></nav>
+  <nav class="project-next"><a href="../projects.html">&larr; All projects</a></nav>
 </main>
 <footer><span>© 2026 Jaden Dunning</span><span>Washington, DC – Baltimore, MD</span></footer>
 </body>
