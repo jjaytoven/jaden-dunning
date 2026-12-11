@@ -65,7 +65,7 @@ nav a.active{color:var(--ink);font-weight:500}
 .button:hover{opacity:.85}
 .button.ghost{background:var(--surface);border:1px solid var(--line-mid);color:var(--ink)}
 .button.ghost:hover{border-color:var(--ink);opacity:1}
-.social-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.social-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--line-mid);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
 .pill:hover{border-color:var(--ink)}
 .pill svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
