@@ -1,10 +1,9 @@
-// Light / dark mode. Uses the visitor's saved choice, otherwise their device setting.
+// Light / dark mode. Light by default; remembers the visitor's choice after they switch.
 (function () {
   var root = document.documentElement;
   var saved = null;
   try { saved = localStorage.getItem('theme'); } catch (e) {}
-  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  root.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  root.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
 
   document.addEventListener('DOMContentLoaded', function () {
     var btn = document.querySelector('.theme-toggle');
