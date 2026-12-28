@@ -248,3 +248,12 @@ body > main + footer{margin-top:0}
 .motto-band blockquote{margin:0 auto;max-width:760px;font-size:clamp(22px,3vw,30px);line-height:1.35;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
 @media(max-width:800px){.motto-band{padding:0 20px 50px}}
 .resume-section h2.edu-next{margin-top:20px}
+/* Skill bars: gradient fill */
+.skill[class*="lvl-"] .skill-bar{height:4px}
+.skill.lvl-proficient{--lvl-from:#7fd6a5}
+.skill.lvl-intermediate{--lvl-from:#9cbcf5}
+.skill.lvl-learning{--lvl-from:#f6cf7a}
+[data-theme="dark"] .skill.lvl-proficient{--lvl-from:#1f6e45}
+[data-theme="dark"] .skill.lvl-intermediate{--lvl-from:#27477f}
+[data-theme="dark"] .skill.lvl-learning{--lvl-from:#7a5410}
+.skill[class*="lvl-"] .skill-bar span{background:linear-gradient(90deg,var(--lvl-from),var(--lvl))}
