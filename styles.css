@@ -228,3 +228,6 @@ body > main + footer{margin-top:0}
 .project-body li strong{color:var(--ink);font-weight:600}
 .project-body a{color:var(--link)}
 .project-body img[src*="rock-templates"]{background:#f5f5f7}
+/* Work / Personal groups */
+.project-group{font-size:22px;font-weight:600;margin:0 0 18px;letter-spacing:-.01em}
+.project-grid + .project-group{margin-top:56px}
