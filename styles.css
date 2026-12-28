@@ -231,3 +231,4 @@ body > main + footer{margin-top:0}
 /* Work / Personal groups */
 .project-group{font-size:22px;font-weight:600;margin:0 0 18px;letter-spacing:-.01em}
 .project-grid + .project-group{margin-top:56px}
+@media(max-width:640px){.project-body .wide-img img[src*="boss-hunt"]{height:auto;object-fit:contain}}
