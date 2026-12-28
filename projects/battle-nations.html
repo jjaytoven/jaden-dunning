@@ -76,10 +76,6 @@ pyautogui.mouseUp(561.0, 203.5)</code></pre>
     <p>Each turn it finds the boars by colour, column by column, then plans. With boars spread out, it uses the wide attacks. When only one column is left, it switches to the column attack so a shot that could hit ten boars isn&rsquo;t wasted on one. It tracks every unit&rsquo;s ammo, rests the heavies in turn, spots reloading attacks by their dark red icons, and drops dead units by checking for the blue selection outline.</p>
 
     <h2>Version 3: hunting the boss</h2>
-    <figure class="float-img">
-      <img src="../images/projects/battle-nations/army-placement.jpg" alt="Army placement screen with the unit bar along the bottom and the Fight button">
-      <figcaption>The placement screen: the bot scrolls the unit bar and places the army itself.</figcaption>
-    </figure>
     <p>The latest raid update farms the Raptor Nest, where the purple boss raptor is worth 10,000 SP but doesn&rsquo;t show up in every raid. Searching for the boss quickly is the whole game.</p>
     <p>Before fighting, the bot flips through each wave preview and counts purple pixels. A boss shows about 1,100 and an empty wave about 10, so 400 is a safe line. No boss means it retreats and attacks again right away. When the boss is there, it places the army itself: it scrolls the unit bar, finds each unit&rsquo;s icon, and reads the &ldquo;Units&rdquo; counter to confirm all seven are on the field.</p>
     <p>In battle it reads the unit name panel to make sure it selected the right unit before spending a shot. It counts the SP from every boss, saves the total to a file so it survives a restart, and stops at the 250,000 SP pool limit.</p>
