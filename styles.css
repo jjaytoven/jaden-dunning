@@ -257,3 +257,6 @@ body > main + footer{margin-top:0}
 [data-theme="dark"] .skill.lvl-intermediate{--lvl-from:#27477f}
 [data-theme="dark"] .skill.lvl-learning{--lvl-from:#7a5410}
 .skill[class*="lvl-"] .skill-bar span{background:linear-gradient(90deg,var(--lvl-from),var(--lvl))}
+/* Skill bars: one shared yellow > blue > green scale across the full track */
+.skill[class*="lvl-"] .skill-bar span{background:linear-gradient(90deg,#f2c230 0%,#f2c230 8%,#3b7ddd 50%,#1a9b55 82%,#1a9b55 100%);background-size:calc(10000% / var(--w)) 100%;background-repeat:no-repeat}
+[data-theme="dark"] .skill[class*="lvl-"] .skill-bar span{background-image:linear-gradient(90deg,#f5cd4a 0%,#f5cd4a 8%,#5c97ff 50%,#3ccf7d 82%,#3ccf7d 100%)}
