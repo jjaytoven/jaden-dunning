@@ -15,7 +15,7 @@
     <div class="chips"><span>Python</span><span>OpenCV</span><span>PyAutoGUI</span><span>Computer vision</span><span>Automation</span></div>
   </header>
 
-  <figure class="project-hero"><img src="../images/projects/battle-nations/card-targeting.jpg" alt="Battle Nations battle with the targeting crosshair on the enemy grid"></figure>
+  <figure class="project-hero"><img src="../images/projects/battle-nations/card-targeting.jpg?v=2" alt="Battle Nations battle with the targeting crosshair on the enemy grid"></figure>
 
   <article class="project-body">
     <h2>Teaching a script to play</h2>
@@ -28,8 +28,8 @@
 
     <h2>Version 1: one script per unit</h2>
     <div class="img-pair">
-      <figure><img src="../images/projects/battle-nations/early-field-agent.jpg" alt="Early battle with heavies and field agents against raptors"><figcaption>Heavies and a Field Agent against Tronk&rsquo;s raptors.</figcaption></figure>
-      <figure><img src="../images/projects/battle-nations/early-heavies.jpg" alt="Early battle with heavies and supply trucks"><figcaption>The same battle with a different support unit.</figcaption></figure>
+      <figure><img src="../images/projects/battle-nations/early-field-agent.jpg?v=2" alt="Early battle with heavies and field agents against raptors"><figcaption>Heavies and a Field Agent against Tronk&rsquo;s raptors.</figcaption></figure>
+      <figure><img src="../images/projects/battle-nations/early-heavies.jpg?v=2" alt="Early battle with heavies and supply trucks"><figcaption>The same battle with a different support unit.</figcaption></figure>
     </div>
     <p>The first working bots each played one battle with one army. Every helper unit got its own script: Super Tank, Field Agent, Chucker, Wimp, Tank Killer and Rocket Truck. Each one looped through the same steps: Attack, confirm, wait for loading, place the heavies, pick the helper, Fight, then click the enemies.</p>
     <p>The fighting itself was hard-coded. Every target was a fixed screen position, with a 12-second pause between attacks to wait for the animation. After a few attacks it checked whether the Raptor Warrior was still standing and fell back to a Cannoneer if it was.</p>
@@ -43,7 +43,7 @@ pyautogui.mouseUp(561.0, 203.5)</code></pre>
 
     <h2>A new map, the same approach</h2>
     <figure class="float-img">
-      <img src="../images/projects/battle-nations/nomad-bigfoot.jpg" alt="Bigfoot Country battle with the Nomad Elemental Rover and heavies">
+      <img src="../images/projects/battle-nations/nomad-bigfoot.jpg?v=2" alt="Bigfoot Country battle with the Nomad Elemental Rover and heavies">
       <figcaption>Bigfoot Country, played with the Nomad Elemental Rover.</figcaption>
     </figure>
     <p>A year later I wrote a script for Bigfoot Country, built around the Nomad Elemental Rover and a 1920&times;1080 screen. It was still the same idea: a fixed list of clicks with timed pauses.</p>
@@ -55,7 +55,7 @@ pyautogui.mouseUp(561.0, 203.5)</code></pre>
 
     <h2>Version 2: reading the board</h2>
     <figure class="float-img left">
-      <img src="../images/projects/battle-nations/rock-templates.png" alt="The four rock pictures the bot looks for">
+      <img src="../images/projects/battle-nations/rock-templates.png?v=2" alt="The four rock pictures the bot looks for">
       <figcaption>The rock pictures the bot matches against the front row.</figcaption>
     </figure>
     <p>The Boar Badlands bot was a rewrite. All positions are stored for a 1280&times;800 picture of the game and scaled to whatever screen it runs on.</p>
