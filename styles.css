@@ -232,3 +232,12 @@ body > main + footer{margin-top:0}
 .project-group{font-size:22px;font-weight:600;margin:0 0 18px;letter-spacing:-.01em}
 .project-grid + .project-group{margin-top:56px}
 @media(max-width:640px){.project-body .wide-img img[src*="boss-hunt"]{height:auto;object-fit:contain}}
+
+/* Skill level colours */
+:root{--lvl-pro:#1a9b55;--lvl-mid:#2f6fdb;--lvl-learn:#d98a0b}
+[data-theme="dark"]{--lvl-pro:#3ccf7d;--lvl-mid:#5c97ff;--lvl-learn:#f2b340}
+.skill.lvl-proficient{--lvl:var(--lvl-pro)}
+.skill.lvl-intermediate{--lvl:var(--lvl-mid)}
+.skill.lvl-learning{--lvl:var(--lvl-learn)}
+.skill[class*="lvl-"] .skill-bar span{background:var(--lvl);opacity:1}
+.skill[class*="lvl-"] .skill-level{color:var(--lvl);font-weight:500}
