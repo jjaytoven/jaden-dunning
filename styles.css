@@ -260,3 +260,10 @@ body > main + footer{margin-top:0}
 /* Skill bars: one shared yellow > blue > green scale across the full track */
 .skill[class*="lvl-"] .skill-bar span{background:linear-gradient(90deg,#f2c230 0%,#f2c230 8%,#3b7ddd 50%,#1a9b55 82%,#1a9b55 100%);background-size:calc(10000% / var(--w)) 100%;background-repeat:no-repeat}
 [data-theme="dark"] .skill[class*="lvl-"] .skill-bar span{background-image:linear-gradient(90deg,#f5cd4a 0%,#f5cd4a 8%,#5c97ff 50%,#3ccf7d 82%,#3ccf7d 100%)}
+
+/* Goal (home page) */
+.goal{max-width:1040px;margin:0 auto 16px;padding:0 48px}
+.goal-label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.goal-text{margin:0;padding:22px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--link);border-radius:var(--radius-lg);color:var(--ink);font-size:17px;line-height:1.6}
+@media(max-width:800px){.goal{padding:0 20px}}
+@media(max-width:520px){.goal{padding:0 16px}.goal-text{font-size:16px;padding:18px 20px}}
